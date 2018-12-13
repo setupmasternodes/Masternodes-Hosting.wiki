@@ -16,3 +16,5 @@ Unlike other services, SetupMasternodes.com makes it easy —you make a payment 
 They will not ask for private keys or masternode coins or access to wallet. You are fully secured and safe.
 
 This team has the resources, experience, and connections to get it up and running for you in little hours from now. All you have to do now is make a payment, and have the required coins available in your local wallet to get it up and running.
+
+Source by: https://medium.com/@blockchain_team/masternode-hosting-any-masternode-b93de71b9852
